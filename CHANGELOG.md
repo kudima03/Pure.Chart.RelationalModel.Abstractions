@@ -6,6 +6,24 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.8.0.0] — 2026-12-17
+
+### Added
+
+- **`IChartSeriesRelationalModel.Color`** — `IString` column storing the
+  series color as a hex `#RRGGBB` string (e.g. `#1F77B4`). The format is
+  documented, not validated.
+
+### Changed
+
+- **Breaking:** implementers of `IChartSeriesRelationalModel` must now
+  provide `Color`.
+
+### Fixed
+
+- The README usage example now reads `IString.TextValue` instead of the
+  non-existent `StringValue`.
+
 ## [0.1.0-preview.7.1.0] — 2026-11-11
 
 ### Added
