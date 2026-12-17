@@ -107,6 +107,6 @@ Consume the interfaces in application code without coupling to a concrete implem
 ```csharp
 void PrintChart(IChartRelationalModel chart)
 {
-    Console.WriteLine($"{chart.Title.StringValue} ({chart.Id.GuidValue})");
+    Console.WriteLine($"{chart.Title.TextValue} ({chart.Id.GuidValue})");
 }
 ```
