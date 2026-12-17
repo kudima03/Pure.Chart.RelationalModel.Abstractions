@@ -16,4 +16,6 @@ public interface IChartSeriesRelationalModel
     public IString YAxisSource { get; }
 
     public IString LineType { get; }
+
+    public IString Color { get; }
 }
